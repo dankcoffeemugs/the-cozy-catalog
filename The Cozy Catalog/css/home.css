@@ -1,0 +1,83 @@
+.home-main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+.home-heading {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.welcome {
+  font-size: 3.25rem;
+  line-height: 1.15;
+  margin: 0 0 1rem;
+}
+
+.welcome-text {
+  max-width: 65ch;
+  margin: 0 auto;
+  font-size: clamp(1rem, 2.2vw, 1.15rem);
+  line-height: 1.65;
+}
+
+.game-heading {
+  text-align: center;
+  font-size: 1.55rem;
+  margin: 0 0 1rem;
+}
+
+.game-review {
+  background-color: #FAF3FF;
+  border-radius: 16px;
+  padding: clamp(1rem, 3vw, 2rem);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.recent-game-art {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+  margin: 0 auto 1rem;
+  border-radius: 10px;
+}
+
+.recent-game-name {
+  text-align: center;
+  font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+  line-height: 1.2;
+  margin: 0 0 1.25rem;
+}
+
+.about-review {
+  text-align: left;
+  font-size: clamp(1rem, 2.2vw, 1.125rem);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.back-to-top {
+    display: inline-block;
+    background-color: #E8D8F8;
+    color: #3D0075;
+    text-decoration: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 1.15rem;
+    padding: 10px 20px;
+    border: 2px solid #3D0075;
+    border-radius: 10px;
+    transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.back-to-top:hover {
+    background-color: #D1B3E8;
+    transform: translateY(-1px);
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+}

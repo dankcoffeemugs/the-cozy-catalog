@@ -1,0 +1,66 @@
+    <!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <title>Game Roulette</title>
+            <link rel="stylesheet" href="css/style.css">
+            <link rel="stylesheet" href="css/randomizer.css">
+        </head>
+        <body id="topOfPage">
+            <header>
+                <div class="page-title"><img src="images/girl-clipart.png" class="title-clipart">The Cozy Catalog<img src="images/fox-clipart.png" class="title-clipart"></div>
+                <nav class="page-tabs">
+                    <a href="index.html" class="tab">Home Page</a>
+                    <a href="video-games.html" class="tab">Video Games</a>
+                    <a href="board-games.html" class="tab">Board Games</a>
+                    <a href="activities.html" class="tab">Other Cozy Activities</a>
+                    <a href="randomizer.html" class="tab active">Game Roulette</a>
+                    <a href="about.html" class="tab">About the Author</a>
+                </nav>
+            </header>
+
+            <main class="roulette-main">
+                <h1 class="roulette-heading">What should I play next?</h1>
+                
+                <section class="filter-panel" aria-label="Optional game filters">
+                    <div class="filter-boxes">
+                        <fieldset class="filter-box">
+                            <legend class="filter-legend">Genre (optional)</legend>
+                            <label class="filter-option select-all-label">
+                                <input type="checkbox" id="select-all-genres">
+                                <span>Select All</span>
+                            </label>
+                            <div id="genre-options" class="filter-options"></div>
+                        </fieldset>
+
+                        <fieldset class="filter-box">
+                            <legend class="filter-legend">Platform (optional)</legend>
+                            <label class="filter-option select-all-label">
+                                <input type="checkbox" id="select-all-platforms">
+                                <span>Select All</span>
+                            </label>
+                            <div id="platform-options" class="filter-options"></div>
+                        </fieldset>
+                    </div>
+
+                    <div class="filter-actions">
+                        <button type="button" id="clear-filters-btn" class="clear-btn">Clear Filters</button>
+                    </div>
+                </section>
+
+                <div class="roulette-trigger">
+                    <button type="button" id="pick-game-btn" class="pick-game-btn">Pick a game!</button>
+                </div>
+
+                <section id="result-area" class="result-area" aria-live="polite">
+                    <p class="result-placeholder">Your picked game will appear here.</p>
+                </section>
+            </main>
+
+            <footer class="footer">
+                <a href="#topOfPage" class="back-to-top">Take me to the top!</a>
+            </footer>
+
+            <script src="js/randomizer.js"></script>
+        </body>
+    </html>

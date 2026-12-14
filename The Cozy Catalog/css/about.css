@@ -1,0 +1,126 @@
+.about-main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3.5rem;
+}
+
+.about-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.about-bio {
+  flex: 1 1 340px;
+  min-width: 0;
+  text-align: center;
+}
+
+.about-title {
+  font-size: 2.75rem;
+  line-height: 1.2;
+  margin: 0 0 1rem;
+  text-align: center;
+}
+
+.about-me-txt {
+  font-size: 1.25rem;
+  line-height: 1.65;
+  margin: 0 auto;
+  max-width: 56ch;
+  text-align: left;
+}
+
+.self-img {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 50%;
+  flex-shrink: 0;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.more-info {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.fav-game-title {
+  font-size: 2.25rem;
+  line-height: 1.25;
+  margin: 0 0 1rem;
+}
+
+.fav-games {
+  display: inline-block;
+  text-align: left;
+  font-size: 1.4rem;
+  line-height: 1.7;
+  margin: 0 auto;
+  padding-left: 1.5rem;
+}
+
+.contact-me {
+  text-align: center;
+}
+
+.contact-heading {
+  font-size: 1.85rem;
+  margin: 0 0 1.25rem;
+}
+
+.contact-links {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.contact-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.35rem;
+  border-radius: 12px;
+  transition: transform 0.15s ease;
+}
+
+.contact-links a:hover,
+.contact-links a:focus-visible {
+  transform: translateY(-2px);
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+
+.email,
+.phone,
+.instagram {
+  display: block;
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .about-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem;
+  }
+
+  .self-img {
+    width: 220px;
+    height: 220px;
+    order: -1;
+  }
+
+  .contact-links {
+    gap: 1.5rem;
+  }
+}
