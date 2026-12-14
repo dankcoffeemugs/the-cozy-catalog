@@ -1,0 +1,77 @@
+    <!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <title>Video Games</title>
+            <link rel="stylesheet" href="css/style.css">
+            <link rel="stylesheet" href="css/video-games.css">
+        </head>
+        <body id="topOfPage">
+            <header>
+                <div class="page-title"><img src="images/girl-clipart.png" class="title-clipart">The Cozy Catalog<img src="images/fox-clipart.png" class="title-clipart"></div>
+                <nav class="page-tabs">
+                    <a href="index.html" class="tab">Home Page</a>
+                    <a href="video-games.html" class="tab active">Video Games</a>
+                    <a href="board-games.html" class="tab">Board Games</a>
+                    <a href="activities.html" class="tab">Other Cozy Activities</a>
+                    <a href="randomizer.html" class="tab">Game Roulette</a>
+                    <a href="about.html" class="tab">About the Author</a>
+                </nav>
+            </header>
+            <main class="container">
+                <section class="filters">
+                    <div class="dropdown">
+                        <button type="button" class="dropdown-btn" onclick="toggleDropdown('genre-menu')">
+                            Genre ▾
+                        </button>
+                        <div id="genre-menu" class="dropdown-menu">
+                            <label><input type="checkbox" class="filter-box" data-filter="genre" value="Adventure">Adventure</label>
+                            <label><input type="checkbox" class="filter-box" data-filter="genre" value="Coop">Co-op</label>
+                            <label><input type="checkbox" class="filter-box" data-filter="genre" value="Cute">Cute</label>
+                            <label><input type="checkbox" class="filter-box" data-filter="genre" value="Puzzle">Puzzle</label>
+                            <label><input type="checkbox" class="filter-box" data-filter="genre" value="RPG">RPG</label>
+                            <label><input type="checkbox" class="filter-box" data-filter="genre" value="Simulation">Simulation</label>
+                        </div>
+                    </div>
+
+                    <div class="dropdown">
+                        <button type="button" class="dropdown-btn" onclick="toggleDropdown('platform-menu')">
+                            Platform ▾
+                        </button>
+                        <div id="platform-menu" class="dropdown-menu">
+                            <label><input type="checkbox" class="filter-box" data-filter="platform" value="Mobile">Mobile</label>
+                            <label><input type="checkbox" class="filter-box" data-filter="platform" value="PC">PC</label>
+                            <label><input type="checkbox" class="filter-box" data-filter="platform" value="PS5">PS5</label>
+                            <label><input type="checkbox" class="filter-box" data-filter="platform" value="Switch">Switch</label>
+                            <label><input type="checkbox" class="filter-box" data-filter="platform" value="Xbox">Xbox</label>
+                        </div>
+                    </div>
+
+                    <div class="dropdown">
+                        <button type="button" class="dropdown-btn" onclick="toggleDropdown('rating-menu')">
+                            Rating ▾
+                        </button>
+                        <div id="rating-menu" class="dropdown-menu">
+                            <label><input type="checkbox" class="filter-box" data-filter="rating" value="5">★★★★★ (5)</label>
+                            <label><input type="checkbox" class="filter-box" data-filter="rating" value="4">★★★★ (4)</label>
+                            <label><input type="checkbox" class="filter-box" data-filter="rating" value="3">★★★ (3)</label>
+                            <label><input type="checkbox" class="filter-box" data-filter="rating" value="2">★★ (2)</label>
+                            <label><input type="checkbox" class="filter-box" data-filter="rating" value="1">★ (1)</label>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="game-grid" class="game-grid">
+
+                </section>
+            </main>
+
+            <div class="to-top-btn">
+                <footer>
+                    <a href="#topOfPage" class="back-to-top">Take me to the top!</a>
+                </footer>
+            <div>
+
+            <script src="js/video-games.js"></script>
+        </body>
+    </html>
